@@ -13,7 +13,11 @@ description: 记录用 Muse 做计划、研究、文案、文件和事项管理�
 
 ## 新用户邀请码
 
+加入链接：https://muse.ai/join
+
 ## `n48999`
+
+截至2026年12月22日还可使用3次；加入后48小时内在设置中兑换邀请码，双方各得10亿 Muse 词元。
 
 加入 Muse 后 48 小时内，在 App 的 **Settings → Redeem referral code** 输入邀请码。
 
