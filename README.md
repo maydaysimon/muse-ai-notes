@@ -1,5 +1,7 @@
 # Muse 个人助理使用笔记
 
+在线阅读：https://maydaysimon.github.io/muse-ai-notes/
+
 这是一个个人使用记录，整理我用 Muse 处理日常事务、资料研究、计划管理和内容创作的实际方法。
 
 ## 我主要用它做什么
