@@ -2,6 +2,8 @@
 
 在线阅读：https://maydaysimon.github.io/muse-ai-notes/
 
+使用指南：[Muse 怎么用：个人 AI 助理使用指南与邀请码](https://maydaysimon.github.io/muse-ai-notes/guide.html)
+
 这是一个个人使用记录，整理我用 Muse 处理日常事务、资料研究、计划管理和内容创作的实际方法。
 
 ## 我主要用它做什么
