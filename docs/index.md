@@ -11,6 +11,8 @@ description: 记录用 Muse 做计划、研究、文案、文件和事项管理�
 - 适合做计划、研究汇总、内容创作和日常事务管理。
 - 涉及账户和交易时，最终操作仍由本人确认。
 
+使用指南：[Muse 怎么用：个人 AI 助理使用指南与邀请码](https://maydaysimon.github.io/muse-ai-notes/guide.html)
+
 ## 新用户邀请码
 
 加入链接：https://muse.ai/join
