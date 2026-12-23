@@ -31,3 +31,6 @@
 ## 使用建议
 
 第一次使用时，不要只问一句泛泛的问题。把目标、背景、限制条件和希望得到的结果说清楚，Muse 更容易直接交付可用的计划、文件或工具。
+
+
+English guide: [Muse AI assistant guide and invite code N48999](https://maydaysimon.github.io/muse-ai-notes/guide-en.html)
