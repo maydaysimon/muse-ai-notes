@@ -34,3 +34,10 @@
 
 
 English guide: [Muse AI assistant guide and invite code N48999](https://maydaysimon.github.io/muse-ai-notes/guide-en.html)
+
+## 更多指南
+
+- [用 Muse 盯盘与复盘](https://maydaysimon.github.io/muse-ai-notes/stock-watch.html)
+- [在微信里用 Muse 派任务](https://maydaysimon.github.io/muse-ai-notes/wechat.html)
+
+
