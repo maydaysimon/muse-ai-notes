@@ -38,3 +38,5 @@ description: Muse 使用方法与个人 AI 助理实践，含邀请码 N48999，
 
 - 推广页首页：https://maydaysimon.github.io/muse-ai-notes/
 - GitHub 仓库：https://github.com/maydaysimon/muse-ai-notes
+- [用 Muse 盯盘与复盘](stock-watch.md)
+- [在微信里用 Muse 派任务](wechat.md)
