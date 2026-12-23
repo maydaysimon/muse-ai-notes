@@ -27,3 +27,10 @@ description: 记录用 Muse 做计划、研究、文案、文件和事项管理�
 
 
 English guide: [Muse AI assistant guide and invite code N48999](https://maydaysimon.github.io/muse-ai-notes/guide-en.html)
+
+## 更多使用指南
+
+- [用 Muse 盯盘与复盘：自选股简报、异动核查和收盘总结](stock-watch.md)
+- [在微信里用 Muse 派任务：说法模板、确认习惯与隐私边界](wechat.md)
+
+
