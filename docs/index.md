@@ -24,3 +24,6 @@ description: 记录用 Muse 做计划、研究、文案、文件和事项管理�
 加入 Muse 后 48 小时内，在 App 的 **Settings → Redeem referral code** 输入邀请码。
 
 > 说明：这是个人邀请码，使用后邀请人可能获得奖励；名额、奖励和资格以 Muse 邀请页面显示为准。
+
+
+English guide: [Muse AI assistant guide and invite code N48999](https://maydaysimon.github.io/muse-ai-notes/guide-en.html)
