@@ -28,7 +28,7 @@ Within 48 hours after joining, open Settings in Muse, find the invite / redeem c
 
 **`N48999`**
 
-Do this promptly: codes entered after the 48-hour window may no longer be accepted. As of 2026-12-22, this code had 3 redemptions remaining; that count is dated, not a live figure, so it may have changed since.
+Do this promptly: codes entered after the 48-hour window may no longer be accepted. As of 2026-12-24, this code had 2 redemptions remaining; that count is dated, not a live figure, so it may have changed since.
 
 ## Reward disclosure
 
