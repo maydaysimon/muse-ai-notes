@@ -33,3 +33,4 @@ English guide: [Muse AI assistant guide and invite code N48999](https://maydaysi
 - [用 Muse 盯盘与复盘：自选股简报、异动核查和收盘总结](stock-watch.md)
 - [在微信里用 Muse 派任务：说法模板、确认习惯与隐私边界](wechat.md)
 -  [Muse 邀请码怎么兑换：48 小时内兑换步骤与常见问题](faq.html)
+- [用 Muse 做定时任务：每日简报、价格盯盘与到期提醒怎么设](scheduled-tasks.html)
